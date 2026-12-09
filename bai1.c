@@ -1,13 +1,16 @@
 #include <stdio.h>
 
 void timMaxMin(int *a, int n, int *max, int *min) {
-    int i; // Khai báo ở đầu hàm
+    int i;
+
     *max = *a;
     *min = *a;
+
     for (i = 1; i < n; i++) {
         if (*(a + i) > *max) {
             *max = *(a + i);
         }
+
         if (*(a + i) < *min) {
             *min = *(a + i);
         }
@@ -15,13 +18,11 @@ void timMaxMin(int *a, int n, int *max, int *min) {
 }
 
 int main() {
-    int a[100], n, i; // Khai báo i ở đây
+    int a[100], n, i;
     int max, min;
 
-    do {
-        printf("Nhap n (1 - 100): ");
-        scanf("%d", &n);
-    } while (n <= 0 || n > 100);
+    printf("Nhap n: ");
+    scanf("%d", &n);
 
     for (i = 0; i < n; i++) {
         printf("a[%d] = ", i);
@@ -30,8 +31,8 @@ int main() {
 
     timMaxMin(a, n, &max, &min);
 
-    printf("So lon nhat: %d", max);
-    printf("\nSo nho nhat: %d", min);
+    printf("So lon nhat: %d\n", max);
+    printf("So nho nhat: %d", min);
 
     return 0;
 }
