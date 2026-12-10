@@ -31,6 +31,7 @@ int main() {
 
     timMaxMin(a, n, &max, &min);
 
+
     printf("So lon nhat: %d\n", max);
     printf("So nho nhat: %d", min);
 
